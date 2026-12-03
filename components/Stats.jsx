@@ -4,9 +4,10 @@ import { HiOutlineLightBulb } from 'react-icons/hi';
 
 const Stats = () => {
     const statsData = [
+        "20+ Tamamlanan Proje",
         "5+ E-Ticaret Sitesi",
         "3+ CRM Sistemi",
-        "10+ Freelance Proje"
+        "4 App Store Uygulaması"
     ];
 
     return (

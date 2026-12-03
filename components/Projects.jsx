@@ -32,6 +32,16 @@ const Projects = () => {
                             <p className="text-sm text-third font-medium leading-relaxed max-w-[550px]">
                                 {project.description}
                             </p>
+                            {project.projectUrl && project.projectUrl !== "#" && (
+                                <a
+                                    href={project.projectUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-xs font-bold text-secondary hover:underline w-fit"
+                                >
+                                    App Store&apos;da incele &rarr;
+                                </a>
+                            )}
                             <div className="flex flex-wrap gap-2 mt-2">
                                 {project.technologies.map((tech) => (
                                     <span key={tech} className="text-[9px] font-bold uppercase tracking-tight text-secondary/70 bg-secondary/5 px-2 py-0.5 rounded-md border border-secondary/10 group-hover:bg-secondary group-hover:text-white transition-all duration-300">

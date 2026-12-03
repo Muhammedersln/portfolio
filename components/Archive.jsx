@@ -5,13 +5,18 @@ import { HiOutlineBriefcase } from 'react-icons/hi';
 const Archive = () => {
     const experiences = [
         {
+            company: "Eraslan Software",
+            role: "Freelance Full Stack Developer",
+            date: "05/2026 - Günümüz",
+        },
+        {
             company: "Elmalı Tech",
             role: "Full Stack Developer",
             date: "01/2025 - 04/2026",
         },
         {
             company: "Monster Notebook",
-            role: "Software Intern",
+            role: "Stajyer (Frontend)",
             date: "07/2023 - 08/2023",
         }
     ];

@@ -55,20 +55,30 @@ const Banner = () => {
         transition={{ duration: 0.5, delay: 0.2 }}
         className="text-base md:text-lg text-third max-w-[550px] leading-relaxed font-medium"
       >
-        Next.js, React Native ve Cloud teknolojileriyle ölçeklenebilir dijital ürünler inşa ediyorum. Teknik altyapıyı kuran ve ürünün büyümesine katkı sağlayan bir geliştiriciyim.
+        AI entegrasyonlu SaaS ürünleri, ödeme altyapılı e-ticaret platformları ve App Store&apos;da yayında 4 mobil uygulama geliştirdim. Next.js, React Native ve Google Cloud ile fikri uçtan uca ürüne dönüştürüyorum.
       </motion.p>
       
       <motion.div
         initial={{ y: 10, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.3 }}
-        className="flex items-center gap-4 pt-4 border-t border-slate-50"
+        className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-50"
       >
+        <div className="flex items-center gap-4">
         <div className="relative flex h-2.5 w-2.5">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
         </div>
         <span className="text-xs font-bold text-third uppercase tracking-wider">İstanbul, Türkiye &bull; Yeni fırsatlara açık</span>
+        </div>
+        <a
+          href="/assets/cv.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-xs font-bold text-white bg-secondary px-4 py-2 rounded-full hover:opacity-90 transition-opacity"
+        >
+          CV&apos;mi indir
+        </a>
       </motion.div>
     </div>
   );

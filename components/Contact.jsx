@@ -2,7 +2,13 @@
 import React from 'react';
 import { AiOutlineLinkedin, AiOutlineGithub, AiOutlineInstagram } from 'react-icons/ai';
 import { FaAppStoreIos } from 'react-icons/fa';
-import { HiOutlineGlobeAlt } from 'react-icons/hi';
+
+const apps = [
+    { name: "Jinxly", desc: "AI destekli film önerisi ve birlikte izleme", url: "https://apps.apple.com/tr/app/jinxly/id6767708857" },
+    { name: "NeHarcadım", desc: "Harcama takibi", url: "https://apps.apple.com/tr/app/neharcad%C4%B1m/id6792763322" },
+    { name: "Aboniko", desc: "Abonelik takibi", url: "https://apps.apple.com/tr/app/aboniko-abonelik-takip/id6759045978" },
+    { name: "Bidua", desc: "Dua ve rüya tabiri", url: "https://apps.apple.com/tr/app/bidua-dua-ve-r%C3%BCya-tabiri/id6766884854" },
+];
 
 const Contact = () => {
     return (
@@ -10,7 +16,7 @@ const Contact = () => {
             {/* Social Grid */}
             <div className="grid grid-cols-3 gap-4">
                 <a 
-                    href="https://www.linkedin.com/in/muhammed-eraslan-466049236/" 
+                    href="https://www.linkedin.com/in/muhammederaslan/" 
                     target="_blank"
                     className="flex flex-col items-center justify-center gap-2 p-4 rounded-[24px] bg-white border border-slate-100 hover:border-[#0077B5]/30 hover:bg-[#0077B5]/5 transition-all group shadow-bentoShadow"
                 >
@@ -32,46 +38,37 @@ const Contact = () => {
                 </a>
             </div>
 
-            {/* Mobile App Card */}
-            <a 
-                href="https://apps.apple.com/tr/app/aboniko-abonelik-takip/id6759045978" 
-                target="_blank"
-                className="w-full bg-[#1C1C1E] rounded-bento p-6 border border-white/10 shadow-xl flex items-center justify-between hover:scale-[1.02] transition-all group overflow-hidden relative"
-            >
+            {/* Mobile Apps Card */}
+            <div className="w-full bg-[#1C1C1E] rounded-bento p-6 border border-white/10 shadow-xl flex flex-col gap-4 relative overflow-hidden">
+                <div className="w-16 h-16 rounded-full bg-blue-500/20 blur-2xl absolute -right-2 -top-2" />
+                <div className="w-16 h-16 rounded-full bg-purple-500/20 blur-2xl absolute -left-2 -bottom-2" />
                 <div className="flex items-center gap-4 relative z-10">
                     <div className="p-3 rounded-2xl bg-white text-black shadow-lg">
                         <FaAppStoreIos className="text-2xl" />
                     </div>
                     <div className="flex flex-col">
                         <span className="text-[10px] font-bold text-white/40 uppercase tracking-widest">App Store</span>
-                        <span className="text-sm font-bold text-white">Aboniko &bull; Yayında</span>
+                        <span className="text-sm font-bold text-white">Yayındaki Uygulamalarım</span>
                     </div>
                 </div>
-                <div className="w-12 h-12 rounded-full bg-blue-500/20 blur-2xl absolute -right-2 -top-2" />
-                <div className="w-12 h-12 rounded-full bg-purple-500/20 blur-2xl absolute -left-2 -bottom-2" />
-                <span className="text-xs font-bold text-white/20 group-hover:text-white/40 transition-colors">Yükle &rarr;</span>
-            </a>
-
-            {/* Eraslan Medya Card */}
-            <a 
-                href="https://www.eraslanmedya.com" 
-                target="_blank"
-                className="w-full bg-white rounded-bento p-6 border border-slate-100 shadow-bentoShadow flex items-center justify-between hover:border-secondary/20 hover:bg-slate-50 transition-all group relative overflow-hidden"
-            >
-                <div className="flex items-center gap-4 relative z-10">
-                    <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100 text-secondary group-hover:bg-secondary group-hover:text-white transition-all shadow-sm">
-                        <HiOutlineGlobeAlt className="text-2xl" />
-                    </div>
-                    <div className="flex flex-col">
-                        <span className="text-[10px] font-bold text-third uppercase tracking-widest">Production</span>
-                        <span className="text-sm font-bold text-primary">eraslanmedya.com</span>
-                    </div>
+                <div className="flex flex-col gap-2 relative z-10">
+                    {apps.map((app) => (
+                        <a
+                            key={app.name}
+                            href={app.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center justify-between px-4 py-3 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all group"
+                        >
+                            <div className="flex flex-col">
+                                <span className="text-sm font-bold text-white">{app.name}</span>
+                                <span className="text-[11px] text-white/50">{app.desc}</span>
+                            </div>
+                            <span className="text-xs font-bold text-white/30 group-hover:text-white/70 transition-colors">&rarr;</span>
+                        </a>
+                    ))}
                 </div>
-                <div className="flex items-center gap-2 relative z-10">
-                    <span className="text-[10px] font-bold text-green-600 bg-green-50 px-2 py-1 rounded-md uppercase tracking-wider">Live</span>
-                    <span className="text-xs font-bold text-third group-hover:text-primary transition-colors">&rarr;</span>
-                </div>
-            </a>
+            </div>
         </div>
     );
 };

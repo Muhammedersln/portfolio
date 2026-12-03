@@ -16,7 +16,7 @@ export const metadata = {
   openGraph: {
     title: 'Muhammed Eraslan | Full Stack Developer',
     description: 'Modern web ve mobil mimariler üzerine odaklanmış bir geliştiriciyim. Projelerimi ve deneyimlerimi inceleyin.',
-    url: 'https://muhammederaslan.com.tr', // Assuming this is the URL, user can update
+    url: 'https://www.muhammederaslan.com',
     siteName: 'Muhammed Eraslan Portfolio',
     images: [
       {

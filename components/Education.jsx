@@ -10,23 +10,23 @@ const Education = () => {
                     <HiOutlineAcademicCap className="text-2xl" />
                 </div>
                 <div className="flex flex-col">
-                    <h3 className="text-xl font-bold text-primary tracking-tight">Education</h3>
+                    <h3 className="text-xl font-bold text-primary tracking-tight">Eğitim</h3>
                     <span className="text-xs font-bold text-third/40 uppercase tracking-widest">2020 - 2024</span>
                 </div>
             </div>
 
             <div className="flex flex-col gap-1">
                 <h4 className="text-lg font-bold text-primary leading-tight">
-                    Bachelor&apos;s in Software Engineering
+                    Yazılım Mühendisliği (Lisans)
                 </h4>
                 <p className="text-sm font-medium text-third italic">
-                    Malatya Turgut Özal University
+                    Malatya Turgut Özal Üniversitesi
                 </p>
             </div>
 
             <div className="mt-auto">
                 <span className="px-4 py-1.5 rounded-full bg-blue-50 text-secondary text-xs font-bold border border-blue-100">
-                    GPA: 3.00
+                    GNO: 3.00
                 </span>
             </div>
         </div>

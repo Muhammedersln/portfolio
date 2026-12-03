@@ -25,17 +25,17 @@ export const projectsData = [
     },
     {
         id: 4,
-        title: "AI Destekli Film ve Sosyal Platform",
+        title: "Jinxly – AI Destekli Film ve Sosyal Platform",
         description: "React Native ile geliştirilen, kullanıcıların birlikte film izleyebileceği ve AI destekli öneriler alabildiği sosyal platform. App Store'da yayında.",
-        projectUrl: "https://apps.apple.com/tr/app/aboniko-abonelik-takip/id6759045978",
+        projectUrl: "https://apps.apple.com/tr/app/jinxly/id6767708857",
         githubUrl: "https://github.com/Muhammedersln",
         technologies: ["React Native", "Expo", "Node.js", "Neon DB", "AI", "App Store"]
     },
     {
         id: 5,
-        title: "E‑Ticaret Platformu (Eraslan Medya)",
-        description: "Custom analytics, SSR, SEO optimizasyonları ve PayTR ödeme altyapısı içeren tam donanımlı e-ticaret sistemi. Admin panel üzerinden uçtan uca yönetim sağlar.",
-        projectUrl: "https://www.eraslanmedya.com",
+        title: "E‑Ticaret Platformu",
+        description: "Custom analytics, SSR, SEO optimizasyonları ve PayTR ödeme altyapısı içeren tam donanımlı e-ticaret sistemi. Admin panel üzerinden sipariş, kullanıcı ve ödeme süreçlerinin uçtan uca yönetimini sağlar.",
+        projectUrl: "#",
         githubUrl: "https://github.com/Muhammedersln",
         technologies: ["Next.js", "Supabase", "Redis", "PayTR", "Vercel", "SEO"]
     }
