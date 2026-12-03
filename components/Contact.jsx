@@ -4,10 +4,10 @@ import { AiOutlineLinkedin, AiOutlineGithub, AiOutlineInstagram } from 'react-ic
 import { FaAppStoreIos } from 'react-icons/fa';
 
 const apps = [
-    { name: "Jinxly", desc: "AI destekli film önerisi ve birlikte izleme", url: "https://apps.apple.com/tr/app/jinxly/id6767708857" },
+    { name: "Bidua", desc: "Dua ve rüya tabiri", url: "https://apps.apple.com/tr/app/bidua-dua-ve-r%C3%BCya-tabiri/id6766884854" },
+    { name: "Jinxly", desc: "Kötü şans günlüğü · AI karakterli sosyal uygulama", url: "https://apps.apple.com/tr/app/jinxly/id6767708857" },
     { name: "NeHarcadım", desc: "Harcama takibi", url: "https://apps.apple.com/tr/app/neharcad%C4%B1m/id6792763322" },
     { name: "Aboniko", desc: "Abonelik takibi", url: "https://apps.apple.com/tr/app/aboniko-abonelik-takip/id6759045978" },
-    { name: "Bidua", desc: "Dua ve rüya tabiri", url: "https://apps.apple.com/tr/app/bidua-dua-ve-r%C3%BCya-tabiri/id6766884854" },
 ];
 
 const Contact = () => {
